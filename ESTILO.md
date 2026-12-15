@@ -25,7 +25,10 @@
 - O perfil também posta outros temas de humor (games, futebol, pesca), alternando com mecânica.
   Ex.: "Seu PC, se ele falasse" (PC com 8 GB de RAM sofrendo), "Pescador contando o tamanho do peixe",
   "Tipos de jogador na pelada de domingo" (sem citar clubes), "Expectativa x realidade no pesqueiro".
-- Ritmo sugerido: 2 de mecânica para 1 de outro tema.
+- Ritmo: ALTERNAR sempre — um de mecânica, o seguinte de outro nicho, e assim por diante (nunca dois de mecânica seguidos).
+  Os outros nichos revezam entre si: games, futebol, pesca (um de cada vez, sem repetir o mesmo nicho em seguida).
+  O perfil não é só de carro: cada nicho pode ter sua própria série com personagem falando (ex.: "Seu PC, se ele falasse",
+  "A vara de pesca, se ela falasse", "A bola, se ela falasse"), no mesmo estilo visual e com a mesma voz.
 
 ## Legenda
 - 1 linha engraçada + chamada para comentar + 5 a 7 hashtags do tema. Ex. do Ep. 1:
