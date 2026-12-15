@@ -1,5 +1,39 @@
 [
-  {"data": "2026-12-15", "ep": 1, "serie": "Seu carro, se ele falasse", "tema": "motor (pistão, 4 tempos)", "arquivo": "reels/ep1_motor.mp4", "instagram_media_id": "18094561100268387", "tiktok": "recusado (postar pelo app)"},
-  {"data": "2026-12-15 18:02 (Brasília)", "ep": 2, "serie": "Seu carro, se ele falasse", "tema": "turbo (turbina, compressor, intercooler, wastegate)", "arquivo": "reels/ep2_turbo.mp4", "instagram_media_id": "18445125637196293", "tiktok": "recusado (postar pelo app)"},
-  {"data": "2026-12-15 18:07 (Brasília)", "ep": 1, "serie": "Seu PC, se ele falasse", "tema": "memória RAM de 8 GB (abas, jogo, memória virtual)", "arquivo": "reels/pc1_ram.mp4", "instagram_media_id": "18362656036221805", "tiktok": "recusado (postar pelo app)"}
+ {
+  "data": "2026-12-15",
+  "ep": 1,
+  "serie": "Seu carro, se ele falasse",
+  "tema": "motor (pistão, 4 tempos)",
+  "arquivo": "reels/ep1_motor.mp4",
+  "instagram_media_id": "18094561100268387",
+  "tiktok": "recusado (postar pelo app)"
+ },
+ {
+  "data": "2026-12-15 18:02 (Brasília)",
+  "ep": 2,
+  "serie": "Seu carro, se ele falasse",
+  "tema": "turbo (turbina, compressor, intercooler, wastegate)",
+  "arquivo": "reels/ep2_turbo.mp4",
+  "instagram_media_id": "18445125637196293",
+  "tiktok": "recusado (postar pelo app)"
+ },
+ {
+  "data": "2026-12-15 18:07 (Brasília)",
+  "ep": 1,
+  "serie": "Seu PC, se ele falasse",
+  "tema": "memória RAM de 8 GB (abas, jogo, memória virtual)",
+  "arquivo": "reels/pc1_ram.mp4",
+  "instagram_media_id": "18362656036221805",
+  "tiktok": "recusado (postar pelo app)"
+ },
+ {
+  "data": "2026-12-15 19:05 (Brasília)",
+  "nicho": "mecânica",
+  "ep": 1,
+  "serie": "O parafuso que sobrou",
+  "tema": "o parafuso que sobrou na montagem",
+  "arquivo": "reels/parafuso_ep1_sobrou.mp4",
+  "instagram_media_id": "17921694849536856",
+  "tiktok": "não tentado (postar pelo app)"
+ }
 ]

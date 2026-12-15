@@ -39,3 +39,9 @@
   https://raw.githubusercontent.com/bernchick/videos/main/reels/ARQUIVO.mp4
 - TikTok recusa esse link (só domínios verificados do Windsor): entregar o arquivo e a legenda para postar pelo app.
 - Registrar cada post em `episodios.json`.
+
+## Série "O parafuso que sobrou" (Parafusinho)
+- Personagem próprio: um parafuso com rosto que sobrou na montagem do motor e roda o carro procurando de onde é.
+- Código: `ferramentas/parafuso.py` (desenho), `parafuso_eps.py` (roteiros), `parafuso_mix.py` (mixagem), `musica.py` (trilha).
+- Voz: pm_alex 1.05 pt-br com rubberband pitch=1.12 (voz mais aguda do personagem); boca sincronizada com a voz.
+- 5 episódios prontos em reels/parafuso_*.mp4; `fila_parafuso.json` guarda os que faltam postar (1 por dia).
