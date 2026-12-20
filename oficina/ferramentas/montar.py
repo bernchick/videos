@@ -86,9 +86,11 @@ def title(cr, t):
     if t >= 2.8: return
     k = max(0.01, back(t / 0.35) * min(1, (2.8 - t) / 0.25))
     cr.save(); cr.translate(W / 2, 330); cr.scale(k, k); cr.translate(-W / 2, -330)
-    s = CFG['tag']; w = tw(cr, s, 40)
-    rrect(cr, W / 2 - w / 2 - 26, 236, w + 52, 62, 31); cr.set_source_rgba(*hexc('#ff5a5f')); cr.fill_preserve()
-    cr.set_source_rgba(*hexc('#111111')); cr.set_line_width(6); cr.stroke(); cr.set_source_rgba(1, 1, 1, 1); cr.move_to(W / 2 - w / 2, 283); cr.show_text(s)
+    s = CFG.get('tag', '')
+    if s:
+        w = tw(cr, s, 40)
+        rrect(cr, W / 2 - w / 2 - 26, 236, w + 52, 62, 31); cr.set_source_rgba(*hexc('#ff5a5f')); cr.fill_preserve()
+        cr.set_source_rgba(*hexc('#111111')); cr.set_line_width(6); cr.stroke(); cr.set_source_rgba(1, 1, 1, 1); cr.move_to(W / 2 - w / 2, 283); cr.show_text(s)
     for s, y, size, col in [('O DESAFIO DO', 380, 72, '#ffffff'), ('GALO CROMADO', 480, 104, '#ffd23f')]:
         w = tw(cr, s, size); outl(cr, s, W / 2 - w / 2, y, size, col, 20)
     cr.restore()
